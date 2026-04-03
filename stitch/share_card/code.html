@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EmojiGrid Daily - Share Card Preview</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;family=Manrope:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-low": "#091328",
+              "background": "#060e20",
+              "surface-container": "#0f1930",
+              "tertiary-dim": "#e79400",
+              "tertiary-fixed-dim": "#e79400",
+              "error-dim": "#d73357",
+              "on-tertiary": "#573500",
+              "inverse-primary": "#494bd7",
+              "primary-fixed": "#9396ff",
+              "on-secondary-fixed-variant": "#9e005e",
+              "secondary-fixed": "#ffc1d6",
+              "tertiary": "#ffb148",
+              "on-secondary": "#460027",
+              "secondary-container": "#aa0266",
+              "secondary-fixed-dim": "#ffaccb",
+              "tertiary-container": "#f8a010",
+              "outline": "#6d758c",
+              "on-secondary-container": "#ffe5ec",
+              "outline-variant": "#40485d",
+              "on-primary-container": "#0a0081",
+              "surface-container-highest": "#192540",
+              "inverse-on-surface": "#4d556b",
+              "on-error-container": "#ffb2b9",
+              "on-primary-fixed-variant": "#0e009d",
+              "surface-container-lowest": "#000000",
+              "on-primary-fixed": "#000000",
+              "primary-dim": "#6063ee",
+              "on-primary": "#0f00a4",
+              "surface-variant": "#192540",
+              "surface": "#060e20",
+              "tertiary-fixed": "#f8a010",
+              "surface-bright": "#1f2b49",
+              "primary-container": "#9396ff",
+              "surface-tint": "#a3a6ff",
+              "on-surface-variant": "#a3aac4",
+              "primary": "#a3a6ff",
+              "on-tertiary-fixed-variant": "#563400",
+              "secondary": "#ff67ad",
+              "on-error": "#490013",
+              "on-tertiary-fixed": "#2a1700",
+              "on-secondary-fixed": "#6b003e",
+              "on-surface": "#dee5ff",
+              "on-background": "#dee5ff",
+              "on-tertiary-container": "#4a2c00",
+              "primary-fixed-dim": "#8387ff",
+              "surface-container-high": "#141f38",
+              "error": "#ff6e84",
+              "secondary-dim": "#ff67ad",
+              "error-container": "#a70138",
+              "inverse-surface": "#faf8ff",
+              "surface-dim": "#060e20"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Manrope"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .kinetic-gradient {
+        background: linear-gradient(135deg, #a3a6ff 0%, #6200EE 100%);
+      }
+      .vibrant-mesh {
+        background-color: #060e20;
+        background-image: 
+          radial-gradient(at 0% 0%, rgba(163, 166, 255, 0.15) 0px, transparent 50%),
+          radial-gradient(at 100% 0%, rgba(255, 103, 173, 0.15) 0px, transparent 50%),
+          radial-gradient(at 100% 100%, rgba(255, 177, 72, 0.1) 0px, transparent 50%);
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body min-h-screen flex flex-col items-center vibrant-mesh">
+<!-- TopAppBar -->
+<header class="bg-[#060e20]/70 backdrop-blur-xl fixed top-0 w-full z-50 shadow-[0_4px_24px_rgba(163,166,255,0.08)]">
+<div class="flex justify-between items-center px-6 h-16 w-full max-w-md mx-auto">
+<div class="flex items-center justify-center p-2 hover:opacity-80 transition-opacity active:scale-95 duration-150">
+<span class="material-symbols-outlined text-[#a3a6ff]" data-icon="info">info</span>
+</div>
+<h1 class="font-['Plus_Jakarta_Sans'] font-bold tracking-tighter text-[#a3a6ff] text-xl font-black tracking-widest uppercase">EmojiGrid Daily</h1>
+<div class="flex items-center justify-center p-2 hover:opacity-80 transition-opacity active:scale-95 duration-150">
+<span class="material-symbols-outlined text-[#a3a6ff]" data-icon="leaderboard">leaderboard</span>
+</div>
+</div>
+</header>
+<main class="flex-1 w-full max-w-md px-6 pt-24 pb-32 flex flex-col items-center">
+<!-- Header Section: Editorial Display -->
+<div class="w-full mb-8">
+<p class="text-secondary font-label font-bold tracking-[0.2em] text-xs uppercase mb-2">Result Preview</p>
+<h2 class="font-headline font-extrabold text-4xl text-on-background tracking-tighter leading-none">Nicely Done!</h2>
+</div>
+<!-- The Share Card (Glassmorphism Acrylic Layering) -->
+<div class="w-full relative group">
+<!-- Decorative Accent behind card -->
+<div class="absolute -inset-1 bg-gradient-to-r from-primary to-secondary rounded-xl blur opacity-20 group-hover:opacity-30 transition duration-1000"></div>
+<div class="relative bg-surface-container/80 backdrop-blur-2xl rounded-xl p-8 shadow-2xl flex flex-col items-center overflow-hidden">
+<!-- Spoiler-Free Tag -->
+<div class="absolute top-4 right-4 bg-surface-bright/50 px-3 py-1 rounded-full backdrop-blur-md">
+<span class="text-[10px] font-bold tracking-widest text-primary uppercase">Spoiler Free</span>
+</div>
+<!-- Card Header -->
+<div class="text-center mb-6">
+<h3 class="font-headline font-black text-2xl tracking-tighter text-on-background">EmojiGrid Daily #42</h3>
+<p class="text-on-surface-variant font-bold text-sm tracking-widest uppercase mt-1">3 / 6 Attempts</p>
+</div>
+<!-- Emoji Grid (Spoiler-Free Blocks) -->
+<div class="grid grid-cols-6 gap-2 p-4 bg-surface-container-low rounded-lg mb-8 shadow-inner">
+<!-- Row 1: Partial/Wrong -->
+<div class="w-8 h-8 rounded-md bg-outline-variant/30 flex items-center justify-center">
+<div class="w-4 h-4 rounded-sm bg-surface-container-highest"></div>
+</div>
+<div class="w-8 h-8 rounded-md bg-outline-variant/30 flex items-center justify-center">
+<div class="w-4 h-4 rounded-sm bg-surface-container-highest"></div>
+</div>
+<div class="w-8 h-8 rounded-md bg-tertiary/20 flex items-center justify-center">
+<div class="w-4 h-4 rounded-sm bg-tertiary"></div>
+</div>
+<div class="w-8 h-8 rounded-md bg-outline-variant/30 flex items-center justify-center">
+<div class="w-4 h-4 rounded-sm bg-surface-container-highest"></div>
+</div>
+<div class="w-8 h-8 rounded-md bg-outline-variant/30 flex items-center justify-center">
+<div class="w-4 h-4 rounded-sm bg-surface-container-highest"></div>
+</div>
+<div class="w-8 h-8 rounded-md bg-outline-variant/30 flex items-center justify-center">
+<div class="w-4 h-4 rounded-sm bg-surface-container-highest"></div>
+</div>
+<!-- Row 2: Partial/Correct -->
+<div class="w-8 h-8 rounded-md bg-primary/20 flex items-center justify-center">
+<div class="w-4 h-4 rounded-sm bg-primary"></div>
+</div>
+<div class="w-8 h-8 rounded-md bg-primary/20 flex items-center justify-center">
+<div class="w-4 h-4 rounded-sm bg-primary"></div>
+</div>
+<div class="w-8 h-8 rounded-md bg-tertiary/20 flex items-center justify-center">
+<div class="w-4 h-4 rounded-sm bg-tertiary"></div>
+</div>
+<div class="w-8 h-8 rounded-md bg-primary/20 flex items-center justify-center">
+<div class="w-4 h-4 rounded-sm bg-primary"></div>
+</div>
+<div class="w-8 h-8 rounded-md bg-outline-variant/30 flex items-center justify-center">
+<div class="w-4 h-4 rounded-sm bg-surface-container-highest"></div>
+</div>
+<div class="w-8 h-8 rounded-md bg-outline-variant/30 flex items-center justify-center">
+<div class="w-4 h-4 rounded-sm bg-surface-container-highest"></div>
+</div>
+<!-- Row 3: WIN -->
+<div class="w-8 h-8 rounded-md bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
+<div class="w-4 h-4 rounded-sm bg-white/40"></div>
+</div>
+<div class="w-8 h-8 rounded-md bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
+<div class="w-4 h-4 rounded-sm bg-white/40"></div>
+</div>
+<div class="w-8 h-8 rounded-md bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
+<div class="w-4 h-4 rounded-sm bg-white/40"></div>
+</div>
+<div class="w-8 h-8 rounded-md bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
+<div class="w-4 h-4 rounded-sm bg-white/40"></div>
+</div>
+<div class="w-8 h-8 rounded-md bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
+<div class="w-4 h-4 rounded-sm bg-white/40"></div>
+</div>
+<div class="w-8 h-8 rounded-md bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
+<div class="w-4 h-4 rounded-sm bg-white/40"></div>
+</div>
+</div>
+<!-- Footer of Card: Identity -->
+<div class="w-full flex items-center justify-between mt-4 pt-6 border-t border-outline-variant/20">
+<div class="flex flex-col">
+<span class="font-headline font-black text-lg tracking-widest text-primary uppercase">EmojiGrid</span>
+<span class="text-[9px] text-on-surface-variant font-bold tracking-widest uppercase">emojigrid.app</span>
+</div>
+<div class="w-16 h-16 bg-white p-1 rounded-md shadow-lg">
+<img alt="QR Code" class="w-full h-full" data-alt="Clean minimalist QR code leading to a mobile application, high contrast black on white background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2qL-qR6Sssoglm7yDM7XJxLCZ2x5bDI9dR1y06zBAM0AquLQV-EKSQ5pG5sL7VNMnt_C6AWHrHbxuV_Ph4ykIG3Ymn4HYEaqeEa46jwb3gqco8Z_7HoYf6xNlcHKmcrE-TVTtfji55hbgZLVla--E-Hu8B_aDVqZ9KfBPY1yDBJUInbedt_do2ZZM-Jm0bLcF7KJilm4XoxqGLxQdH9kYtq0P2jyh7sxi41u4-2MBHDTztPPjuJ8ALhTYa7j-8Mt4CQ6l4s1dMok"/>
+</div>
+</div>
+</div>
+</div>
+<!-- CTA Action Buttons -->
+<div class="w-full mt-10 space-y-4">
+<button class="w-full h-[64px] kinetic-gradient rounded-full flex items-center justify-center gap-3 shadow-[0_0_24px_rgba(163,166,255,0.3)] hover:opacity-90 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-white" data-icon="share">share</span>
+<span class="text-white font-label font-bold tracking-widest uppercase text-sm">POST TO STORY</span>
+</button>
+<button class="w-full h-[64px] bg-surface-container-high rounded-full flex items-center justify-center gap-3 border border-outline-variant/15 hover:bg-surface-bright active:scale-95 transition-all">
+<span class="material-symbols-outlined text-primary" data-icon="content_copy">content_copy</span>
+<span class="text-on-surface font-label font-bold tracking-widest uppercase text-sm">COPY TO CLIPBOARD</span>
+</button>
+</div>
+<div class="mt-8 flex gap-4 items-center opacity-40">
+<img alt="App Store" class="h-8" data-alt="Apple App Store download badge with white logo and text on black rounded rectangle" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbhe7orK0gsTWGwkeuA9XiPHCLaZpa13snRB4iH_EpvqW3FMyXALeuZCMGOVNy2zqpUOdKJIour823MMRNvVvW7fJqjF0J69IBW6SOuzKwJT_4Q5CpsXVTLCzZmSSkRq2w65y3FAIbumLwhUVsGT7vUoA-a0Mw0w4lSi6L9aeCS9XkRCCiOvAvLQb4EFdh_jIxeBUvdSzVtJ5sRCLmPWpmX524xDRfLVFXse8jv-hiZ_UKOqAmwVW259rGlIWlbo9OoylJZrOG15k"/>
+<img alt="Google Play" class="h-8" data-alt="Google Play Store download badge with colorful icon and text on black rounded rectangle" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZ8MxjV5OpCB_hJtdOSt0WcUmOpUAHgvGA-6KAApVEwvaK-hlWRC4xoxXX-Qdu5qi5xDQQ6dBmkE1cO_uniKZHcnXmdkdOs8JtbAWbvOp-3Iwk8XNwOzubhbgQS59jLA0xWFEDhWW2pyqhTx6NtkF7AMnUTYYiiHm7LzA9jC66RQ6Ho4qvCJF1uYG_ZgQBxcUfB18PzrdkstK0mUTUVHFzjMV66boUzoHTPA-tgwy--jDE-T8ptiYfG3nPMqt0nk84lT764veBTyI"/>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-end pb-8 px-10 bg-[#0f1930]/80 backdrop-blur-2xl rounded-t-[2.5rem] z-50 shadow-[0_-8px_32px_rgba(6,14,32,0.5)]">
+<div class="flex items-center justify-center text-slate-500 p-4 hover:text-[#ff67ad] transition-colors active:scale-90 duration-200">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+</div>
+<div class="flex items-center justify-center bg-gradient-to-br from-[#a3a6ff] to-[#6200EE] text-white rounded-full p-4 scale-110 -translate-y-4 shadow-[0_0_20px_rgba(163,166,255,0.4)] active:scale-90 duration-200">
+<span class="material-symbols-outlined" data-icon="play_circle" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+</div>
+<div class="flex items-center justify-center text-slate-500 p-4 hover:text-[#ff67ad] transition-colors active:scale-90 duration-200">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</div>
+</nav>
+</body></html>

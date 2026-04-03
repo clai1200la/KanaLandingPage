@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EmojiGrid Daily</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-low": "#091328",
+              "background": "#060e20",
+              "surface-container": "#0f1930",
+              "tertiary-dim": "#e79400",
+              "tertiary-fixed-dim": "#e79400",
+              "error-dim": "#d73357",
+              "on-tertiary": "#573500",
+              "inverse-primary": "#494bd7",
+              "primary-fixed": "#9396ff",
+              "on-secondary-fixed-variant": "#9e005e",
+              "secondary-fixed": "#ffc1d6",
+              "tertiary": "#ffb148",
+              "on-secondary": "#460027",
+              "secondary-container": "#aa0266",
+              "secondary-fixed-dim": "#ffaccb",
+              "tertiary-container": "#f8a010",
+              "outline": "#6d758c",
+              "on-secondary-container": "#ffe5ec",
+              "outline-variant": "#40485d",
+              "on-primary-container": "#0a0081",
+              "surface-container-highest": "#192540",
+              "inverse-on-surface": "#4d556b",
+              "on-error-container": "#ffb2b9",
+              "on-primary-fixed-variant": "#0e009d",
+              "surface-container-lowest": "#000000",
+              "on-primary-fixed": "#000000",
+              "primary-dim": "#6063ee",
+              "on-primary": "#0f00a4",
+              "surface-variant": "#192540",
+              "surface": "#060e20",
+              "tertiary-fixed": "#f8a010",
+              "surface-bright": "#1f2b49",
+              "primary-container": "#9396ff",
+              "surface-tint": "#a3a6ff",
+              "on-surface-variant": "#a3aac4",
+              "primary": "#a3a6ff",
+              "on-tertiary-fixed-variant": "#563400",
+              "secondary": "#ff67ad",
+              "on-error": "#490013",
+              "on-tertiary-fixed": "#2a1700",
+              "on-secondary-fixed": "#6b003e",
+              "on-surface": "#dee5ff",
+              "on-background": "#dee5ff",
+              "on-tertiary-container": "#4a2c00",
+              "primary-fixed-dim": "#8387ff",
+              "surface-container-high": "#141f38",
+              "error": "#ff6e84",
+              "secondary-dim": "#ff67ad",
+              "error-container": "#a70138",
+              "inverse-surface": "#faf8ff",
+              "surface-dim": "#060e20"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Manrope"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #060e20;
+            color: #dee5ff;
+            font-family: 'Manrope', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background min-h-screen flex flex-col items-center overflow-x-hidden selection:bg-secondary/30">
+<!-- Top Navigation Anchor -->
+<header class="fixed top-0 w-full z-50 bg-[#060e20]/70 backdrop-blur-xl shadow-[0_4px_24px_rgba(163,166,255,0.08)]">
+<nav class="flex justify-between items-center px-6 h-16 w-full max-w-md mx-auto">
+<button class="text-[#a3a6ff] hover:opacity-80 transition-opacity active:scale-95 duration-150">
+<span class="material-symbols-outlined" data-icon="info">info</span>
+</button>
+<h1 class="text-xl font-black tracking-widest text-[#a3a6ff] uppercase font-['Plus_Jakarta_Sans']">EmojiGrid Daily</h1>
+<button class="text-[#a3a6ff] hover:opacity-80 transition-opacity active:scale-95 duration-150">
+<span class="material-symbols-outlined" data-icon="leaderboard">leaderboard</span>
+</button>
+</nav>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 flex flex-col items-center justify-center w-full max-w-md px-8 pt-24 pb-32">
+<!-- Hero Section -->
+<div class="w-full text-center mb-12 space-y-2">
+<p class="text-secondary font-headline font-bold uppercase tracking-[0.2em] text-xs">Season One</p>
+<h2 class="text-5xl font-headline font-extrabold tracking-tighter text-on-background">
+                EmojiGrid Daily <span class="text-primary">#42</span>
+</h2>
+</div>
+<!-- Central Streak Card (The "Jewel") -->
+<div class="relative group mb-16">
+<div class="absolute -inset-1 bg-gradient-to-r from-primary to-secondary rounded-xl blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
+<div class="relative bg-surface-container-high rounded-xl p-8 flex flex-col items-center shadow-2xl">
+<div class="bg-secondary/10 p-4 rounded-full mb-4">
+<span class="material-symbols-outlined text-secondary text-5xl" data-icon="local_fire_department" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+</div>
+<div class="text-center">
+<span class="block text-4xl font-headline font-black text-on-surface leading-none">7 DAY</span>
+<span class="block text-sm font-body font-bold text-secondary tracking-widest uppercase mt-1">Streak!</span>
+</div>
+</div>
+</div>
+<!-- Primary Action -->
+<div class="w-full space-y-6 flex flex-col items-center">
+<button class="w-full h-16 bg-gradient-to-br from-primary to-secondary-container rounded-full text-white font-headline font-black text-xl tracking-widest shadow-[0_0_40px_rgba(163,166,255,0.3)] hover:shadow-[0_0_60px_rgba(255,103,173,0.4)] transition-all active:scale-95">
+                PLAY TODAY
+            </button>
+<div class="flex items-center gap-2 px-6 py-3 bg-surface-container rounded-full border border-outline-variant/15">
+<span class="material-symbols-outlined text-tertiary text-sm" data-icon="schedule">schedule</span>
+<p class="text-xs font-body font-semibold text-on-surface-variant tracking-wide uppercase">
+                    Tomorrow's puzzle in <span class="text-on-surface">14h 22m</span>
+</p>
+</div>
+</div>
+<!-- Editorial Visual Element (Asymmetric) -->
+<div class="absolute right-[-10%] top-[40%] opacity-10 pointer-events-none select-none">
+<div class="grid grid-cols-2 gap-4 rotate-12">
+<div class="w-24 h-24 bg-primary rounded-lg flex items-center justify-center text-4xl">🧩</div>
+<div class="w-24 h-24 bg-secondary rounded-lg flex items-center justify-center text-4xl">🔥</div>
+<div class="w-24 h-24 bg-surface-container-highest rounded-lg flex items-center justify-center text-4xl">✨</div>
+<div class="w-24 h-24 bg-tertiary rounded-lg flex items-center justify-center text-4xl">⚡</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Shell -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-end pb-8 px-10 bg-[#0f1930]/80 backdrop-blur-2xl shadow-[0_-8px_32px_rgba(6,14,32,0.5)] rounded-t-[2.5rem] z-50">
+<!-- Home (Active) -->
+<a class="flex items-center justify-center bg-gradient-to-br from-[#a3a6ff] to-[#6200EE] text-white rounded-full p-4 scale-110 -translate-y-4 shadow-[0_0_20px_rgba(163,166,255,0.4)] active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+</a>
+<!-- Play/Game (Inactive) -->
+<a class="flex items-center justify-center text-slate-500 p-4 hover:text-[#ff67ad] transition-colors active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="play_circle">play_circle</span>
+</a>
+<!-- Settings (Inactive) -->
+<a class="flex items-center justify-center text-slate-500 p-4 hover:text-[#ff67ad] transition-colors active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</a>
+</nav>
+<!-- Global Background Mesh -->
+<div class="fixed inset-0 -z-10 overflow-hidden pointer-events-none">
+<div class="absolute top-[-10%] left-[-10%] w-[50%] h-[50%] rounded-full bg-primary/10 blur-[120px]"></div>
+<div class="absolute bottom-[-10%] right-[-10%] w-[60%] h-[60%] rounded-full bg-secondary/5 blur-[120px]"></div>
+</div>
+</body></html>

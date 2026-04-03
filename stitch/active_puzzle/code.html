@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EmojiGrid Daily - Active Puzzle</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;family=Manrope:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-low": "#091328",
+              "background": "#060e20",
+              "surface-container": "#0f1930",
+              "tertiary-dim": "#e79400",
+              "tertiary-fixed-dim": "#e79400",
+              "error-dim": "#d73357",
+              "on-tertiary": "#573500",
+              "inverse-primary": "#494bd7",
+              "primary-fixed": "#9396ff",
+              "on-secondary-fixed-variant": "#9e005e",
+              "secondary-fixed": "#ffc1d6",
+              "tertiary": "#ffb148",
+              "on-secondary": "#460027",
+              "secondary-container": "#aa0266",
+              "secondary-fixed-dim": "#ffaccb",
+              "tertiary-container": "#f8a010",
+              "outline": "#6d758c",
+              "on-secondary-container": "#ffe5ec",
+              "outline-variant": "#40485d",
+              "on-primary-container": "#0a0081",
+              "surface-container-highest": "#192540",
+              "inverse-on-surface": "#4d556b",
+              "on-error-container": "#ffb2b9",
+              "on-primary-fixed-variant": "#0e009d",
+              "surface-container-lowest": "#000000",
+              "on-primary-fixed": "#000000",
+              "primary-dim": "#6063ee",
+              "on-primary": "#0f00a4",
+              "surface-variant": "#192540",
+              "surface": "#060e20",
+              "tertiary-fixed": "#f8a010",
+              "surface-bright": "#1f2b49",
+              "primary-container": "#9396ff",
+              "surface-tint": "#a3a6ff",
+              "on-surface-variant": "#a3aac4",
+              "primary": "#a3a6ff",
+              "on-tertiary-fixed-variant": "#563400",
+              "secondary": "#ff67ad",
+              "on-error": "#490013",
+              "on-tertiary-fixed": "#2a1700",
+              "on-secondary-fixed": "#6b003e",
+              "on-surface": "#dee5ff",
+              "on-background": "#dee5ff",
+              "on-tertiary-container": "#4a2c00",
+              "primary-fixed-dim": "#8387ff",
+              "surface-container-high": "#141f38",
+              "error": "#ff6e84",
+              "secondary-dim": "#ff67ad",
+              "error-container": "#a70138",
+              "inverse-surface": "#faf8ff",
+              "surface-dim": "#060e20"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Manrope"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            backdrop-filter: blur(24px);
+        }
+        /* Custom "glow" for correct guess */
+        .success-glow {
+            box-shadow: 0 0 20px rgba(163, 166, 255, 0.3);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body min-h-screen flex flex-col items-center">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#060e20]/70 backdrop-blur-xl shadow-[0_4px_24px_rgba(163,166,255,0.08)]">
+<div class="flex justify-between items-center px-6 h-16 w-full max-w-md mx-auto">
+<div class="flex items-center gap-4">
+<button class="hover:opacity-80 transition-opacity active:scale-95 duration-150 text-[#a3a6ff]">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+</div>
+<h1 class="text-[#a3a6ff] font-['Plus_Jakarta_Sans'] font-bold tracking-tighter text-xl">Puzzle #42</h1>
+<div class="flex items-center gap-4">
+<button class="hover:opacity-80 transition-opacity active:scale-95 duration-150 text-[#a3a6ff]">
+<span class="material-symbols-outlined" data-icon="info">info</span>
+</button>
+</div>
+</div>
+</header>
+<main class="w-full max-w-md px-6 pt-24 pb-32 flex flex-col gap-8">
+<!-- Clue Section (The Hero) -->
+<section class="flex flex-col items-center gap-4 py-6">
+<div class="flex gap-4 p-6 rounded-lg bg-surface-container-high relative overflow-hidden">
+<div class="absolute inset-0 opacity-10 bg-gradient-to-br from-primary to-secondary"></div>
+<div class="text-5xl drop-shadow-xl z-10">🍿</div>
+<div class="text-5xl drop-shadow-xl z-10">🥤</div>
+<div class="text-5xl drop-shadow-xl z-10">🎬</div>
+</div>
+<span class="font-label text-sm uppercase tracking-[0.2em] text-on-surface-variant font-bold">Category: Movie Night</span>
+</section>
+<!-- Attempts Grid -->
+<section class="grid grid-rows-6 gap-3 w-full">
+<!-- Row 1: Correct Guess -->
+<div class="grid grid-cols-5 gap-3 h-14 w-full">
+<div class="col-span-4 bg-primary text-on-primary-container rounded-md flex items-center px-4 font-headline font-extrabold uppercase tracking-widest success-glow relative overflow-hidden">
+<div class="absolute top-0 right-0 p-1 opacity-40">
+<span class="material-symbols-outlined text-[16px]" data-icon="auto_awesome">auto_awesome</span>
+</div>
+                    BLOCKBUSTER
+                </div>
+<div class="bg-primary flex items-center justify-center rounded-md">
+<span class="material-symbols-outlined text-white" data-icon="check" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+</div>
+<!-- Row 2: Partial Guess -->
+<div class="grid grid-cols-5 gap-3 h-14 w-full">
+<div class="col-span-4 bg-tertiary-container/20 border-2 border-tertiary-container/30 text-tertiary rounded-md flex items-center px-4 font-headline font-extrabold uppercase tracking-widest">
+                    POPCORN SHOW
+                </div>
+<div class="bg-tertiary-container flex items-center justify-center rounded-md">
+<span class="material-symbols-outlined text-on-tertiary-container" data-icon="priority_high" style="font-variation-settings: 'FILL' 1;">priority_high</span>
+</div>
+</div>
+<!-- Row 3: Current Attempt -->
+<div class="grid grid-cols-5 gap-3 h-14 w-full">
+<div class="col-span-4 bg-surface-container-highest border-2 border-primary/40 text-on-surface rounded-md flex items-center px-4 font-headline font-extrabold uppercase tracking-widest">
+                    CINE|
+                </div>
+<div class="bg-surface-container-high flex items-center justify-center rounded-md">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="edit_note">edit_note</span>
+</div>
+</div>
+<!-- Empty Rows -->
+<div class="grid grid-cols-5 gap-3 h-14 w-full">
+<div class="col-span-4 bg-surface-container-low border-2 border-outline-variant/20 rounded-md"></div>
+<div class="bg-surface-container-low border-2 border-outline-variant/20 rounded-md"></div>
+</div>
+<div class="grid grid-cols-5 gap-3 h-14 w-full">
+<div class="col-span-4 bg-surface-container-low border-2 border-outline-variant/20 rounded-md"></div>
+<div class="bg-surface-container-low border-2 border-outline-variant/20 rounded-md"></div>
+</div>
+<div class="grid grid-cols-5 gap-3 h-14 w-full">
+<div class="col-span-4 bg-surface-container-low border-2 border-outline-variant/20 rounded-md"></div>
+<div class="bg-surface-container-low border-2 border-outline-variant/20 rounded-md"></div>
+</div>
+</section>
+<!-- Input Section -->
+<section class="mt-auto w-full flex flex-col gap-4">
+<div class="flex flex-col gap-2">
+<div class="flex gap-2">
+<input class="flex-1 bg-surface-container-highest border-none rounded-lg h-14 px-4 focus:ring-2 focus:ring-primary text-on-surface font-bold placeholder:text-outline placeholder:font-normal" placeholder="Type your guess..." type="text"/>
+<button class="bg-gradient-to-br from-primary to-primary-dim text-on-primary-fixed h-14 px-8 rounded-lg font-label font-black tracking-widest active:scale-95 transition-transform">
+                        SUBMIT
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Suppressed as per task focused journey but provided in JSON, following logic: active state is 'play_circle' for game) -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-end pb-8 px-10 bg-[#0f1930]/80 backdrop-blur-2xl z-50 rounded-t-[2.5rem] shadow-[0_-8px_32px_rgba(6,14,32,0.5)]">
+<div class="flex items-center justify-center text-slate-500 p-4 hover:text-[#ff67ad] transition-colors active:scale-90 duration-200">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+</div>
+<div class="flex items-center justify-center bg-gradient-to-br from-[#a3a6ff] to-[#6200EE] text-white rounded-full p-4 scale-110 -translate-y-4 shadow-[0_0_20px_rgba(163,166,255,0.4)] active:scale-90 duration-200">
+<span class="material-symbols-outlined" data-icon="play_circle" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+</div>
+<div class="flex items-center justify-center text-slate-500 p-4 hover:text-[#ff67ad] transition-colors active:scale-90 duration-200">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</div>
+</nav>
+<!-- Aesthetic Decorative Elements -->
+<div class="fixed top-20 -left-20 w-64 h-64 bg-primary/10 blur-[100px] pointer-events-none"></div>
+<div class="fixed bottom-40 -right-20 w-64 h-64 bg-secondary/10 blur-[100px] pointer-events-none"></div>
+</body></html>
