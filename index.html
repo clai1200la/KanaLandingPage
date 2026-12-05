@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kana Chow · In-Home Childcare in San Francisco · 日本語OK</title>
+<meta name="description" content="Warm, experienced in-home childcare in San Francisco. Fluent in Japanese. 7 days a week, 8am–8pm.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  /* ====== EDIT THESE COLORS IF YOU WANT A DIFFERENT LOOK ====== */
+  :root {
+    --bg: #fffaf5;
+    --card: #ffffff;
+    --ink: #2d2a26;
+    --muted: #6b645c;
+    --accent: #e8836b;      /* soft coral */
+    --accent-dark: #c9654e;
+    --soft: #fde8e1;        /* light coral */
+    --sage: #e7efe6;
+    --line: #eee4da;
+    --radius: 16px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "Noto Sans JP", system-ui, sans-serif;
+    background: var(--bg); color: var(--ink); line-height: 1.65; font-size: 17px;
+  }
+  h1, h2, h3 { font-family: "Zen Maru Gothic", "Noto Sans JP", sans-serif; line-height: 1.25; }
+  a { color: var(--accent-dark); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+  section { padding: 72px 0; }
+  .section-title { font-size: 2rem; text-align: center; margin-bottom: 6px; }
+  .section-sub { text-align: center; color: var(--muted); margin-bottom: 36px; }
+  .jp { color: var(--muted); font-size: .95em; }
+
+  /* Nav */
+  nav { position: sticky; top: 0; z-index: 10; background: rgba(255,250,245,.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .logo { font-family: "Zen Maru Gothic", sans-serif; font-weight: 700; font-size: 1.25rem; text-decoration: none; color: var(--ink); }
+  .logo span { color: var(--accent); }
+  nav ul { display: flex; gap: 22px; list-style: none; }
+  nav ul a { text-decoration: none; color: var(--ink); font-size: .95rem; }
+  nav ul a:hover { color: var(--accent-dark); }
+  @media (max-width: 720px) { nav ul { display: none; } }
+
+  .btn {
+    display: inline-block; background: var(--accent); color: #fff; border: none; cursor: pointer;
+    padding: 14px 28px; border-radius: 999px; font-size: 1rem; font-weight: 700; text-decoration: none;
+    font-family: inherit; transition: background .15s;
+  }
+  .btn:hover { background: var(--accent-dark); }
+  .btn:disabled { opacity: .5; cursor: not-allowed; }
+  .btn.ghost { background: transparent; color: var(--accent-dark); border: 2px solid var(--accent); }
+  .btn.small { padding: 10px 18px; font-size: .9rem; }
+
+  /* Hero */
+  .hero { padding: 56px 0 72px; }
+  .hero .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; }
+  .hero h1 { font-size: 2.7rem; margin-bottom: 14px; }
+  .hero p.lead { font-size: 1.15rem; color: var(--muted); margin-bottom: 22px; }
+  .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+  .badge { background: var(--soft); color: var(--accent-dark); padding: 6px 14px; border-radius: 999px; font-size: .88rem; font-weight: 500; }
+  .badge.sage { background: var(--sage); color: #4b6b48; }
+  .hero-cta { display: flex; gap: 12px; flex-wrap: wrap; }
+  .hero-photo { position: relative; }
+  .hero-photo img {
+    width: 100%; aspect-ratio: 4/5; object-fit: cover; border-radius: 28px;
+    box-shadow: 0 20px 50px rgba(200,120,90,.18); background: var(--soft);
+  }
+  .hero-photo .tag {
+    position: absolute; bottom: 18px; left: -14px; background: #fff; padding: 12px 18px;
+    border-radius: 14px; box-shadow: 0 8px 24px rgba(0,0,0,.08); font-size: .92rem;
+  }
+  @media (max-width: 820px) {
+    .hero .wrap { grid-template-columns: 1fr; }
+    .hero h1 { font-size: 2.1rem; }
+    .hero-photo { max-width: 380px; margin: 0 auto; }
+  }
+
+  /* Pricing strip */
+  .strip { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 28px 0; }
+  .strip .wrap { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; text-align: center; }
+  .strip strong { display: block; font-size: 1.4rem; font-family: "Zen Maru Gothic", sans-serif; }
+  .strip span { color: var(--muted); font-size: .9rem; }
+  @media (max-width: 720px) { .strip .wrap { grid-template-columns: repeat(2, 1fr); row-gap: 22px; } }
+
+  /* About */
+  .about .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+  .about h2 { font-size: 2rem; margin-bottom: 16px; }
+  .about p { margin-bottom: 14px; }
+  .about ul { list-style: none; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
+  .about li { padding: 10px 0 10px 32px; position: relative; border-bottom: 1px dashed var(--line); }
+  .about li:last-child { border-bottom: none; }
+  .about li::before { content: "✿"; position: absolute; left: 4px; color: var(--accent); }
+  @media (max-width: 820px) { .about .wrap { grid-template-columns: 1fr; } }
+
+  /* Booking */
+  .booking { background: var(--sage); }
+  .card { background: var(--card); border-radius: var(--radius); padding: 28px; box-shadow: 0 6px 24px rgba(0,0,0,.05); }
+  .booking-grid { display: grid; grid-template-columns: 340px 1fr; gap: 24px; align-items: start; }
+  @media (max-width: 860px) { .booking-grid { grid-template-columns: 1fr; } }
+
+  /* Calendar */
+  .cal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+  .cal-head h3 { font-size: 1.15rem; }
+  .cal-nav { background: var(--soft); border: none; width: 36px; height: 36px; border-radius: 50%; cursor: pointer; font-size: 1.1rem; color: var(--accent-dark); }
+  .cal-nav:disabled { opacity: .3; cursor: not-allowed; }
+  .cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; text-align: center; }
+  .cal-dow { font-size: .78rem; color: var(--muted); padding: 6px 0; font-weight: 500; }
+  .cal-day {
+    aspect-ratio: 1; border: none; background: transparent; border-radius: 10px; cursor: pointer;
+    font-family: inherit; font-size: .95rem; color: var(--ink);
+  }
+  .cal-day:hover:not(:disabled) { background: var(--soft); }
+  .cal-day:disabled { color: #cfc6bc; cursor: not-allowed; }
+  .cal-day.today { outline: 2px solid var(--line); }
+  .cal-day.selected { background: var(--accent); color: #fff; font-weight: 700; }
+  .cal-note { font-size: .85rem; color: var(--muted); margin-top: 12px; }
+
+  /* Forms */
+  form .row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  @media (max-width: 560px) { form .row { grid-template-columns: 1fr; } }
+  label { display: block; font-size: .9rem; font-weight: 500; margin-bottom: 14px; }
+  label .opt { color: var(--muted); font-weight: 400; }
+  input, select, textarea {
+    display: block; width: 100%; margin-top: 6px; padding: 11px 13px; font-size: 1rem; font-family: inherit;
+    border: 1.5px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink);
+  }
+  input:focus, select:focus, textarea:focus { outline: none; border-color: var(--accent); }
+  textarea { min-height: 96px; resize: vertical; }
+  .selected-date { background: var(--soft); border-radius: 10px; padding: 12px 14px; margin-bottom: 16px; font-weight: 500; }
+  .selected-date.empty { background: #fff4e5; color: #9a6b1f; font-weight: 400; }
+  .estimate { background: var(--bg); border: 1px dashed var(--accent); border-radius: 10px; padding: 14px; margin: 4px 0 18px; font-size: .95rem; }
+  .estimate strong { font-size: 1.15rem; }
+  .form-msg { margin-top: 14px; padding: 12px 14px; border-radius: 10px; display: none; }
+  .form-msg.ok { display: block; background: #e6f4e8; color: #2f6b38; }
+  .form-msg.err { display: block; background: #fdeaea; color: #9b2c2c; }
+  .hp { position: absolute; left: -9999px; }
+
+  /* Testimonials */
+  .t-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  @media (max-width: 860px) { .t-grid { grid-template-columns: 1fr; } }
+  .t-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
+  .t-stars { color: #f0a640; letter-spacing: 2px; margin-bottom: 10px; }
+  .t-card p { margin-bottom: 14px; }
+  .t-who { font-size: .9rem; color: var(--muted); }
+  .t-who strong { color: var(--ink); }
+
+  /* FAQ */
+  .faq { max-width: 760px; margin: 0 auto; }
+  details { background: var(--card); border: 1px solid var(--line); border-radius: 12px; margin-bottom: 10px; padding: 0 20px; }
+  summary { cursor: pointer; padding: 18px 0; font-weight: 500; list-style: none; position: relative; padding-right: 28px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; position: absolute; right: 0; top: 14px; font-size: 1.4rem; color: var(--accent); }
+  details[open] summary::after { content: "–"; }
+  details p { padding-bottom: 18px; color: var(--muted); }
+
+  /* Contact */
+  .contact { background: var(--soft); }
+  .contact .card { max-width: 640px; margin: 0 auto; }
+
+  footer { text-align: center; padding: 32px 0; color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#top" class="logo">Kana <span>Childcare</span></a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#book">Book</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>Loving, in-home childcare in San Francisco</h1>
+      <p class="lead">Hi, I'm Kana. I care for your children in your home, 7 days a week. Fluent in English and Japanese.<br><span class="jp">サンフランシスコでお子様をご自宅でお預かりします。日本語対応可能です。</span></p>
+      <div class="badges">
+        <span class="badge">日本語OK · Fluent Japanese</span>
+        <span class="badge sage">Japanese daycare experience</span>
+        <span class="badge">I come to your home</span>
+      </div>
+      <div class="hero-cta">
+        <a href="#book" class="btn">Book a day</a>
+        <a href="#contact" class="btn ghost">Ask a question</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <!-- PLACEHOLDER PHOTO: replace src with a real photo of Kana (e.g. "kana.jpg" in this folder) -->
+      <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=800&q=80"
+           alt="Kana Chow, childcare provider, smiling"
+           onerror="this.onerror=null;this.src='placeholder.svg';">
+      <div class="tag">🌸 日本語でも安心</div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ PRICING STRIP ============ -->
+<div class="strip">
+  <div class="wrap">
+    <div><strong>$50 / hr</strong><span>8am – 5pm</span></div>
+    <div><strong id="otRateStrip">$75 / hr</strong><span>Overtime, 5pm – 8pm</span></div>
+    <div><strong>7 days</strong><span>Monday – Sunday</span></div>
+    <div><strong>San Francisco</strong><span>In your home</span></div>
+  </div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="wrap">
+    <div>
+      <h2>About me <span class="jp" style="font-size:.6em">自己紹介</span></h2>
+      <p>I'm Kana, and I truly love children. Few things make me happier than watching a shy toddler start to laugh, or seeing a child proudly finish a puzzle they thought was too hard.</p>
+      <p>I worked at a Japanese daycare, where I learned how much structure, gentle routines, and respect help children feel safe. I bring that same calm, caring approach into every home I visit.</p>
+      <p>I'm fully fluent in Japanese, so I'm happy to speak Japanese with your children, read Japanese picture books, sing songs, and help them keep their language strong at home.</p>
+      <p class="jp">子どもたちが大好きです。日本の保育園での勤務経験を活かし、安心・安全で温かい保育を心がけています。日本語での声かけや絵本の読み聞かせもお任せください。</p>
+    </div>
+    <ul>
+      <li>Former caregiver at a Japanese daycare</li>
+      <li>Fluent in Japanese and English</li>
+      <li>Infants, toddlers, and school-age kids</li>
+      <li>Meals, naps, play, homework help, bedtime</li>
+      <li>Available Monday – Sunday, 8am – 8pm</li>
+      <li>I come to your home anywhere in San Francisco</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ BOOKING ============ -->
+<section class="booking" id="book">
+  <div class="wrap">
+    <h2 class="section-title">Book a day <span class="jp" style="font-size:.6em">ご予約</span></h2>
+    <p class="section-sub">Pick a date, fill in the details, and I'll email you to confirm within 24 hours.</p>
+
+    <div class="booking-grid">
+      <!-- Calendar -->
+      <div class="card">
+        <div class="cal-head">
+          <button type="button" class="cal-nav" id="calPrev" aria-label="Previous month">‹</button>
+          <h3 id="calTitle"></h3>
+          <button type="button" class="cal-nav" id="calNext" aria-label="Next month">›</button>
+        </div>
+        <div class="cal-grid" id="calGrid"></div>
+        <p class="cal-note">Available every day, 8am – 8pm. Requests are confirmed by email.</p>
+      </div>
+
+      <!-- Booking form -->
+      <div class="card">
+        <form id="bookingForm">
+          <div class="selected-date empty" id="selectedDateBox">👈 Please pick a date on the calendar</div>
+          <input type="hidden" name="Date" id="dateField">
+
+          <div class="row">
+            <label>Start time
+              <select name="Start time" id="startTime" required></select>
+            </label>
+            <label>End time
+              <select name="End time" id="endTime" required></select>
+            </label>
+          </div>
+
+          <div class="estimate" id="estimate">Choose a start and end time to see your estimate.</div>
+          <input type="hidden" name="Estimated cost" id="estimateField">
+
+          <div class="row">
+            <label>Your name
+              <input type="text" name="Parent name" required autocomplete="name">
+            </label>
+            <label>Email
+              <input type="email" name="email" required autocomplete="email">
+            </label>
+          </div>
+          <div class="row">
+            <label>Phone
+              <input type="tel" name="Phone" required autocomplete="tel">
+            </label>
+            <label>Neighborhood / address
+              <input type="text" name="Address" required placeholder="e.g. Sunset, Richmond, Noe Valley">
+            </label>
+          </div>
+          <div class="row">
+            <label>Number of children
+              <select name="Number of children" required>
+                <option>1</option><option>2</option><option>3</option><option>4+</option>
+              </select>
+            </label>
+            <label>Children's ages
+              <input type="text" name="Children ages" required placeholder="e.g. 2 and 5">
+            </label>
+          </div>
+          <label>Preferred language with your child
+            <select name="Language">
+              <option>English</option>
+              <option>Japanese / 日本語</option>
+              <option>Both</option>
+            </select>
+          </label>
+          <label>Anything I should know? <span class="opt">(allergies, routines, etc.)</span>
+            <textarea name="Notes"></textarea>
+          </label>
+          <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
+
+          <button type="submit" class="btn" id="bookBtn">Send booking request</button>
+          <div class="form-msg" id="bookMsg"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS (placeholder content) ============ -->
+<section id="reviews">
+  <div class="wrap">
+    <h2 class="section-title">What parents say <span class="jp" style="font-size:.6em">お客様の声</span></h2>
+    <p class="section-sub">From families across San Francisco</p>
+    <div class="t-grid">
+      <div class="t-card">
+        <div class="t-stars">★★★★★</div>
+        <p>"Kana is wonderful with our 2-year-old. She speaks Japanese with him all day, and his grandparents noticed how much his vocabulary improved."</p>
+        <div class="t-who"><strong>Yuki T.</strong> · Inner Sunset</div>
+      </div>
+      <div class="t-card">
+        <div class="t-stars">★★★★★</div>
+        <p>"Punctual, calm, and so organized. Our daughter asks for Kana every weekend. We finally get a real date night."</p>
+        <div class="t-who"><strong>Jenny L.</strong> · Richmond District</div>
+      </div>
+      <div class="t-card">
+        <div class="t-stars">★★★★★</div>
+        <p>「日本の保育園で働いていた経験があるので、とても安心してお任せできます。子どもたちも大好きです。」</p>
+        <div class="t-who"><strong>Mika S.</strong> · Noe Valley</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="section-title">FAQ <span class="jp" style="font-size:.6em">よくある質問</span></h2>
+    <p class="section-sub">Quick answers to common questions</p>
+    <div class="faq">
+      <details>
+        <summary>How much does it cost?</summary>
+        <p>$50 per hour from 8am to 5pm. After 5pm, the overtime rate of <span class="otRate">$75</span> per hour applies until 8pm.</p>
+      </details>
+      <details>
+        <summary>What are your hours?</summary>
+        <p>I'm available Monday through Sunday, 8am to 8pm.</p>
+      </details>
+      <details>
+        <summary>Where do you provide care?</summary>
+        <p>I come to your home anywhere in San Francisco.</p>
+      </details>
+      <details>
+        <summary>Can you speak Japanese with my child? / 日本語で対応できますか？</summary>
+        <p>Yes. I'm fully fluent in Japanese and happy to speak only Japanese, only English, or both, whatever your family prefers. はい、日本語で対応できます。</p>
+      </details>
+      <details>
+        <summary>How does booking work?</summary>
+        <p>Pick a date and time above and send your request. I'll review it and email you within 24 hours to confirm. Your booking is only final once I confirm.</p>
+      </details>
+      <details>
+        <summary>What ages do you care for?</summary>
+        <p>Infants, toddlers, and school-age children. Let me know your children's ages and any special needs when you book.</p>
+      </details>
+      <details>
+        <summary>Can we meet before the first booking?</summary>
+        <p>Of course. Send me a message below and we can set up a short meet-and-greet so your child can get to know me first.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT / QUESTIONS ============ -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2 class="section-title">Have a question? <span class="jp" style="font-size:.6em">お問い合わせ</span></h2>
+    <p class="section-sub">Send me a message in English or Japanese. I'll reply by email.</p>
+    <div class="card">
+      <form id="questionForm">
+        <div class="row">
+          <label>Your name
+            <input type="text" name="Name" required autocomplete="name">
+          </label>
+          <label>Email
+            <input type="email" name="email" required autocomplete="email">
+          </label>
+        </div>
+        <label>Your question
+          <textarea name="Question" required></textarea>
+        </label>
+        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
+        <button type="submit" class="btn">Send message</button>
+        <div class="form-msg" id="questionMsg"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © <span id="year"></span> Kana Chow · In-home childcare · San Francisco, CA
+</footer>
+
+<script>
+/* =========================================================
+   SETTINGS: change these and everything on the page updates
+   ========================================================= */
+const KANA_EMAIL   = "REPLACE_WITH_KANA_EMAIL@example.com"; // <-- put Kana's real email here
+const BASE_RATE     = 50;   // $ per hour, 8am–5pm
+const OVERTIME_RATE = 75;   // $ per hour, 5pm–8pm  (confirm with Kana)
+const OPEN_HOUR     = 8;    // 8am
+const OVERTIME_HOUR = 17;   // 5pm
+const CLOSE_HOUR    = 20;   // 8pm
+const MONTHS_AHEAD  = 3;    // how far ahead parents can book
+
+const FORM_ENDPOINT = "https://formsubmit.co/ajax/" + KANA_EMAIL;
+
+/* ---------- Show overtime rate everywhere ---------- */
+document.getElementById("otRateStrip").textContent = "$" + OVERTIME_RATE + " / hr";
+document.querySelectorAll(".otRate").forEach(el => el.textContent = "$" + OVERTIME_RATE);
+document.getElementById("year").textContent = new Date().getFullYear();
+
+/* ---------- Calendar ---------- */
+const today = new Date(); today.setHours(0,0,0,0);
+const maxDate = new Date(today.getFullYear(), today.getMonth() + MONTHS_AHEAD + 1, 0);
+let viewYear = today.getFullYear(), viewMonth = today.getMonth();
+let selectedDate = null;
+
+const calGrid = document.getElementById("calGrid");
+const calTitle = document.getElementById("calTitle");
+const prevBtn = document.getElementById("calPrev");
+const nextBtn = document.getElementById("calNext");
+
+function renderCalendar() {
+  calGrid.innerHTML = "";
+  ["Su","Mo","Tu","We","Th","Fr","Sa"].forEach(d => {
+    const el = document.createElement("div"); el.className = "cal-dow"; el.textContent = d; calGrid.appendChild(el);
+  });
+  const first = new Date(viewYear, viewMonth, 1);
+  const daysInMonth = new Date(viewYear, viewMonth + 1, 0).getDate();
+  calTitle.textContent = first.toLocaleString("en-US", { month: "long", year: "numeric" });
+
+  for (let i = 0; i < first.getDay(); i++) calGrid.appendChild(document.createElement("div"));
+
+  for (let d = 1; d <= daysInMonth; d++) {
+    const date = new Date(viewYear, viewMonth, d);
+    const btn = document.createElement("button");
+    btn.type = "button"; btn.className = "cal-day"; btn.textContent = d;
+    if (date < today || date > maxDate) btn.disabled = true;
+    if (date.getTime() === today.getTime()) btn.classList.add("today");
+    if (selectedDate && date.getTime() === selectedDate.getTime()) btn.classList.add("selected");
+    btn.addEventListener("click", () => selectDate(date));
+    calGrid.appendChild(btn);
+  }
+  prevBtn.disabled = (viewYear === today.getFullYear() && viewMonth === today.getMonth());
+  nextBtn.disabled = (viewYear === maxDate.getFullYear() && viewMonth === maxDate.getMonth());
+}
+
+function selectDate(date) {
+  selectedDate = date;
+  const label = date.toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric" });
+  const box = document.getElementById("selectedDateBox");
+  box.textContent = "📅 " + label;
+  box.classList.remove("empty");
+  document.getElementById("dateField").value = label;
+  renderCalendar();
+}
+
+prevBtn.addEventListener("click", () => { viewMonth--; if (viewMonth < 0) { viewMonth = 11; viewYear--; } renderCalendar(); });
+nextBtn.addEventListener("click", () => { viewMonth++; if (viewMonth > 11) { viewMonth = 0; viewYear++; } renderCalendar(); });
+renderCalendar();
+
+/* ---------- Time pickers + price estimate ---------- */
+function fmtTime(h) {
+  const hour = Math.floor(h), min = h % 1 ? "30" : "00";
+  const ampm = hour >= 12 ? "pm" : "am";
+  const h12 = hour % 12 === 0 ? 12 : hour % 12;
+  return h12 + ":" + min + " " + ampm;
+}
+const startSel = document.getElementById("startTime");
+const endSel = document.getElementById("endTime");
+for (let h = OPEN_HOUR; h < CLOSE_HOUR; h += 0.5) startSel.add(new Option(fmtTime(h), h));
+function fillEnd() {
+  const start = parseFloat(startSel.value);
+  const prev = parseFloat(endSel.value);
+  endSel.innerHTML = "";
+  for (let h = start + 1; h <= CLOSE_HOUR; h += 0.5) endSel.add(new Option(fmtTime(h), h));
+  if (prev > start) endSel.value = prev;
+}
+startSel.value = 9; fillEnd(); endSel.value = 13;
+
+function updateEstimate() {
+  const s = parseFloat(startSel.value), e = parseFloat(endSel.value);
+  const regular = Math.max(0, Math.min(e, OVERTIME_HOUR) - s);
+  const overtime = Math.max(0, e - Math.max(s, OVERTIME_HOUR));
+  const total = regular * BASE_RATE + overtime * OVERTIME_RATE;
+  let html = "Estimated total: <strong>$" + total.toFixed(0) + "</strong><br>";
+  html += regular + " hr × $" + BASE_RATE;
+  if (overtime) html += " + " + overtime + " hr overtime × $" + OVERTIME_RATE;
+  document.getElementById("estimate").innerHTML = html;
+  document.getElementById("estimateField").value =
+    "$" + total.toFixed(0) + " (" + regular + "h regular" + (overtime ? ", " + overtime + "h overtime" : "") + ")";
+}
+startSel.addEventListener("change", () => { fillEnd(); updateEstimate(); });
+endSel.addEventListener("change", updateEstimate);
+updateEstimate();
+
+/* ---------- Send forms to Kana's email (via FormSubmit) ---------- */
+async function sendForm(form, msgEl, subject, extra) {
+  const data = Object.fromEntries(new FormData(form).entries());
+  if (data._honey) return; // spam bot
+  Object.assign(data, { _subject: subject, _template: "table", _captcha: "false" }, extra || {});
+  data._replyto = data.email;
+  const btn = form.querySelector("button[type=submit]");
+  btn.disabled = true; msgEl.className = "form-msg";
+  try {
+    const res = await fetch(FORM_ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify(data)
+    });
+    if (!res.ok) throw new Error("bad status");
+    return true;
+  } catch (err) {
+    msgEl.className = "form-msg err";
+    msgEl.textContent = "Sorry, something went wrong. Please try again or email " + KANA_EMAIL + " directly.";
+    return false;
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+document.getElementById("bookingForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const msg = document.getElementById("bookMsg");
+  if (!selectedDate) {
+    msg.className = "form-msg err"; msg.textContent = "Please pick a date on the calendar first.";
+    return;
+  }
+  const form = e.target;
+  const subject = "New booking request: " + document.getElementById("dateField").value;
+  const extra = {
+    "Start time": fmtTime(parseFloat(startSel.value)),
+    "End time": fmtTime(parseFloat(endSel.value))
+  };
+  if (await sendForm(form, msg, subject, extra)) {
+    msg.className = "form-msg ok";
+    msg.textContent = "Thank you! Your request was sent. Kana will email you within 24 hours to confirm. ありがとうございます！";
+    form.reset(); selectedDate = null; renderCalendar();
+    const box = document.getElementById("selectedDateBox");
+    box.textContent = "👈 Please pick a date on the calendar"; box.classList.add("empty");
+    startSel.value = 9; fillEnd(); endSel.value = 13; updateEstimate();
+  }
+});
+
+document.getElementById("questionForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const msg = document.getElementById("questionMsg");
+  if (await sendForm(e.target, msg, "New question from your website")) {
+    msg.className = "form-msg ok";
+    msg.textContent = "Thanks! Your message was sent. Kana will reply by email soon.";
+    e.target.reset();
+  }
+});
+</script>
+</body>
+</html>

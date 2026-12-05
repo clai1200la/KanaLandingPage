@@ -1,50 +1,16 @@
-# EmojiGrid Daily (MVP Scaffold)
+# Kana Chow – In-Home Childcare (San Francisco)
 
-This repo contains the MVP docs plus a SwiftUI iOS app source scaffold for **EmojiGrid Daily**.
+One-page website. Everything is in `index.html`. No build step.
 
-## Included
-- Product spec: `PRODUCT.md`
-- Design system spec: `DESIGN.md`
-- Build checklist: `TODO.md`
-- App source: `EmojiGridDaily/`
-- Tests: `EmojiGridDailyTests/`
+## Before going live (3 edits in `index.html`)
+1. **Email:** search for `REPLACE_WITH_KANA_EMAIL@example.com` and put Kana's real email.
+2. **Overtime rate:** `OVERTIME_RATE = 75` (currently a placeholder, 1.5x). Change if needed.
+3. **Photo:** replace the Unsplash image `src` with Kana's real photo (e.g. drop `kana.jpg` in this folder and use `src="kana.jpg"`).
+4. Replace the placeholder testimonials with real ones.
 
-## Run (Xcode)
-1. Open Xcode (15.4+ or 16+), then create a new iOS App project named `EmojiGridDaily`.
-2. Set Interface to `SwiftUI`, Language to `Swift`, and iOS Deployment Target to **17.0**.
-3. Replace the generated app source files with the files from:
-   - `EmojiGridDaily/App`
-   - `EmojiGridDaily/DesignSystem`
-   - `EmojiGridDaily/Models`
-   - `EmojiGridDaily/Services`
-   - `EmojiGridDaily/ViewModels`
-   - `EmojiGridDaily/Views`
-   - `EmojiGridDaily/Utilities`
-4. Add `EmojiGridDaily/Resources/puzzles.json` to the app target (check **Copy items if needed** + target membership).
-5. Add the test files from `EmojiGridDailyTests/` into your app’s test target.
-6. Build and run on iPhone 15 simulator (or any iOS 17+ simulator/device).
+## How the forms work
+Forms send to Kana's email through [FormSubmit](https://formsubmit.co) (free, no account).
+The **first** submission sends Kana an activation email. She must click "Activate" once; after that every booking/question arrives in her inbox. She approves a booking by replying to the parent.
 
-## Verify MVP Flow
-1. Open app -> Home tab shows puzzle number + streak card.
-2. Tap `Play Today` -> Play tab opens daily puzzle.
-3. Enter guesses and submit up to 6 attempts.
-4. On completion, result sheet appears.
-5. Tap `Share Result` to open iOS share sheet with spoiler-free card.
-6. Kill/relaunch app; streak/history remain persisted.
-
-## Notes
-- Puzzle selection is deterministic by local date using a fixed anchor date.
-- Persistence is local-only via `UserDefaults` encoded snapshot.
-- No backend/auth/cloud dependencies.
-
-## Test In VS Code
-1. Open `/Users/evan/Desktop/EmojiGrid` in VS Code.
-2. Open Terminal in VS Code and run:
-   - `xcodebuild -project EmojiGridDaily.xcodeproj -scheme EmojiGridDaily -destination 'platform=iOS Simulator,name=iPhone 17' build`
-   - `xcodebuild -project EmojiGridDaily.xcodeproj -scheme EmojiGridDaily -destination 'platform=iOS Simulator,name=iPhone 17' test`
-3. Or use the built-in VS Code tasks:
-   - `Terminal` -> `Run Task...` -> `iOS: Build (Simulator)`
-   - `Terminal` -> `Run Task...` -> `iOS: Test (Simulator)`
-4. If your simulator name differs, run:
-   - `xcrun simctl list devices available`
-   - then replace `name=iPhone 17` in commands/tasks.
+## Hosting (free)
+GitHub Pages: repo Settings → Pages → Deploy from branch → `main` / root.
